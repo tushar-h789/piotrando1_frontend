@@ -1,36 +1,43 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Spawn Drop
 
-## Getting Started
+A website showcasing Spawn Drop mystery repacks of trading cards.
 
-First, run the development server:
+[Live demo](https://piotrando1.netlify.app/)
+
+## Features
+
+- **Product showcase:** Present mystery packs and card collections.
+- **Business services:** Sections about B2B distribution, custom branding, sourcing, and delivery and logistics.
+- **Information pages:** About, products, and contact pages, plus frequently asked questions and testimonials.
+- **Localization:** Language support built with i18next and react-i18next.
+
+## Tech stack
+
+i18next · Next.js · React · React Hook Form · react-i18next · Tailwind CSS · TypeScript
+
+## Getting started
 
 ```bash
+git clone https://github.com/tushar-h789/piotrando1_frontend.git
+cd piotrando1_frontend
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Available Scripts
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm start` | Start the production server |
+| `npm run lint` | Run ESLint |
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Project Structure
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+piotrando1_frontend/
+├── public/  # Static assets
+├── src/  # Application source code
+└── types/  # Shared TypeScript types
+```
